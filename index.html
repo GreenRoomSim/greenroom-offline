@@ -51,8 +51,24 @@
         }
 
         .wordmark span {
-            color: #2CBF79;
-        }
+    color: #2CBF79;
+    font-size: 0.78em;
+    display: inline-block;
+    animation: onlinePulse 2s ease-in-out infinite;
+}
+
+@keyframes onlinePulse {
+    0%, 100% {
+        text-shadow: 0 0 3px rgba(44, 191, 121, 0.2),
+                     0 0 8px rgba(44, 191, 121, 0.15);
+    }
+
+    50% {
+        text-shadow: 0 0 8px rgba(44, 191, 121, 0.65),
+                     0 0 20px rgba(44, 191, 121, 0.4),
+                     0 0 32px rgba(44, 191, 121, 0.2);
+    }
+}
 
         .launch-date {
             color: #2CBF79;
